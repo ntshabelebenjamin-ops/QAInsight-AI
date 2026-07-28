@@ -1,0 +1,11 @@
+StudentID,Faculty,Programme,Module,Attendance,LMS_Logins,Assessment,FeedbackDays,Satisfaction,Risk,Comment
+S001,Medicine,MBChB,Anatomy,95,112,84,7,5,Low,"Excellent teaching"
+S002,Pharmacy,BPharm,Pharmacology,61,22,48,28,2,High,"Feedback takes too long"
+S003,Science,BSc,Biochemistry,54,18,41,31,1,High,"LMS crashes often"
+S004,Nursing,BNurs,Physiology,88,73,76,10,4,Low,"Tutors are supportive"
+S005,Dentistry,BDS,Oral Biology,79,55,69,12,4,Medium,"Need more practical sessions"
+S006,Medicine,MBChB,Physiology,92,98,88,6,5,Low,"Very engaging lecturer"
+S007,Pharmacy,BPharm,Pharmaceutics,67,34,58,18,3,Medium,"Assessment instructions unclear"
+S008,Science,BSc,Chemistry,45,15,36,35,1,High,"Poor WiFi connection"
+S009,Nursing,BNurs,Anatomy,84,70,73,9,4,Low,"Good learning resources"
+S010,Dentistry,BDS,Dental Materials,72,48,62,15,3,Medium,"Library closes too early"
