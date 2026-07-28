@@ -1,34 +1,43 @@
-
 import streamlit as st
 
-# Configure the page
+# Page configuration
 st.set_page_config(
     page_title="QAInsight AI",
     page_icon="📊",
     layout="wide"
 )
 
-# Title
+# Header
 st.title("📊 QAInsight AI")
-
-# Subtitle
 st.subheader("From Quality Indicators to Insightful, Impact-Driven Decisions")
-
-# Welcome message
-st.success("Welcome to QAInsight AI!")
-
-st.write("""
-This application demonstrates how Artificial Intelligence,
-Strategic Data, and Student Voice can support
-Quality Assurance in Higher Education.
-""")
 
 st.markdown("---")
 
-st.header("Quality Indicators")
+# Dashboard Title
+st.header("Institutional Quality Dashboard")
 
-col1, col2, col3 = st.columns(3)
+# KPI Cards
+col1, col2, col3, col4 = st.columns(4)
 
-col1.metric("Pass Rate", "82%")
-col2.metric("Student Satisfaction", "4.1 / 5")
-col3.metric("Graduation Rate", "76%")
+with col1:
+    st.metric("Pass Rate", "82%", "+2%")
+
+with col2:
+    st.metric("Graduation Rate", "76%", "+1.5%")
+
+with col3:
+    st.metric("Student Satisfaction", "4.1 / 5", "+0.3")
+
+with col4:
+    st.metric("Students at Risk", "423", "-18")
+
+st.markdown("---")
+
+st.write("### About this Dashboard")
+
+st.write("""
+This dashboard demonstrates how strategic data and Artificial Intelligence
+can support evidence-based Quality Assurance in Higher Education.
+
+The data displayed is simulated for demonstration purposes.
+""")
